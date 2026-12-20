@@ -26,7 +26,7 @@ flowchart LR
 
 ## 🛠️ Skills
 
-- **Process & cleanroom:** photolithography (EVG620, AZ4562), Bosch DRIE, O₂ plasma ashing, PECVD, ICPCVD, RF sputtering, thermal evaporation, lift-off, annealing
+- **Process & cleanroom:** photolithography, Bosch DRIE, O₂ plasma ashing, PECVD, ICPCVD, RF sputtering, thermal evaporation, lift-off, annealing
 - **Metrology:** cross-sectional SEM, AFM, ellipsometry, profilometry, optical microscopy, UV–NIR spectroscopy
 - **Data:** Python, MATLAB, JMP, SPC (Levey-Jennings, Westgard rules), t-tests, root-cause analysis
 - **Simulation:** SEMulator3D, Silvaco TCAD, COMSOL, Ansys Lumerical
